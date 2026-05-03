@@ -1,0 +1,33 @@
+first we willnstapython 3.11 ll 
+
+then some packages
+
+then project
+
+
+AI learning chatbot
+
+https://drive.google.com/file/d/1QljKiduyl9iSNFgILF-uoj_bb6lensNX/view?usp=sharing
+
+in python 3.12 project may or may not run
+first we try. it not running , then we install python 3.11
+
+
+===
+how to run the project
+
+
+open cmd prompt
+
+c:\users\jeya\>d:
+d:\cd pythonchatbottest
+d:\pythonchatbottest\>python chatbotgui.py
+
+
+
+d:\pythonchatbottest\>cd FlaskDeployedApp
+d:\pythonchatbottest\FlaskDeplyedApp\>python app.py
+d:\pythonchatbottest\FlaskDeplyedApp\>python app2.py
+
+
+
